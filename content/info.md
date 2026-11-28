@@ -5,11 +5,7 @@ url: "/info/"
 summary: "info"
 ---
 
-Hi, I'm a data scientist researching, building, and deploying machine learning and AI systems.
-
-I also design A/B experiments and apply causal inference methods to measure impact and drive data-informed decisions.
-
-I work in personalisation, product, and growth data science. I created this blog to build the foundations for a career in quantitative data science and quantitative development, and to share what I learn along the way.
+I work in personalisation, product, and growth data science. I created this blog to explore my interests and build a solid foundation in quantitative data science and quantitative development, and to share what I learn along the way.
 
 ## What you'll find here
 
