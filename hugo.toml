@@ -34,7 +34,7 @@ enableEmoji = true
 
   [params.homeInfoParams]
     Title = "Hi, I'm Michael"
-    Content = "Bringing data science experience into quantitative finance, showcasing research, projects and insights in the field."
+    Content = "Bridging my data science experience into quantitative finance, showcasing research, projects and insights in the field."
 
   [[params.socialIcons]]
     name = 'github'
