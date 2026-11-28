@@ -34,7 +34,7 @@ enableEmoji = true
 
   [params.homeInfoParams]
     Title = "Hi, I'm Michael"
-    Content = "Exploring Quantitative Development and Applied Science. Building stuff and sharing research along the way."
+    Content = "Data scientist working towards a role as a Quantitative Developer or Quantitative Data Scientist. Building tools and sharing research along the way."
 
   [[params.socialIcons]]
     name = 'github'
