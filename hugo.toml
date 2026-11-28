@@ -33,7 +33,7 @@ enableEmoji = true
   hideFooter = false
 
   [params.homeInfoParams]
-    Title = "Hi, I'm Michael"
+    Title = "Thinking in Models"
     Content = "Bridging my data science experience into Applied AI and Quantitative Finance, showcasing research, projects and insights in the field."
 
   [[params.socialIcons]]
