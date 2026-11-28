@@ -5,7 +5,7 @@ url: "/info/"
 summary: "info"
 ---
 
-I work in personalisation, product, and growth data science. I created this blog to explore my interests and build a solid foundation in quantitative data science and quantitative development, and to share what I learn along the way.
+I work in personalisation, product, and growth data science. I created this blog to explore my interests and build a solid foundation in Applied AI, quantitative data science and quantitative development, and to share what I learn along the way.
 
 ## What you'll find here
 

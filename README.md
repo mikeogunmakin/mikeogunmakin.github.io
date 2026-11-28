@@ -1,5 +1,5 @@
 # mikeogunmakin.github.io
-My personal website showcasing research, projects, and insights in quantitative finance.
+My personal website showcasing research, projects, and insights in Applied AI and quantitative finance.
 
 Built with [Hugo](https://gohugo.io/) and the [PaperMod](https://github.com/adityatelange/hugo-PaperMod) theme.
 
