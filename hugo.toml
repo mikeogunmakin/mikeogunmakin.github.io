@@ -15,7 +15,7 @@ enableEmoji = true
 [params]
   env = 'production'
   title = 'Michael O.'
-  description = 'Projects I have built, articles I have written, and ideas I am exploring.'
+  description = 'My personal website showcasing research, projects, and insights in quantitative finance.'
   keywords = ['blog', 'portfolio', 'articles']
   author = 'Michael O.'
   mainSections = ['mresearch', 'mindmaps']

@@ -1,5 +1,5 @@
 # mikeogunmakin.github.io
-A personal website where I share projects I’ve built, articles I’ve written, and ideas I’m exploring along the way.
+My personal website showcasing research, projects, and insights in quantitative finance.
 
 Built with [Hugo](https://gohugo.io/) and the [PaperMod](https://github.com/adityatelange/hugo-PaperMod) theme.
 
