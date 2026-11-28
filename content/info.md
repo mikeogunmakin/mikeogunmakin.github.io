@@ -9,7 +9,7 @@ Hi, I'm a data scientist researching, building, and deploying machine learning a
 
 I also design A/B experiments and apply causal inference methods to measure impact and drive data-informed decisions.
 
-I work in personalisation, product, and growth data science. I created this blog to share my interest in quantitative development and explore ideas at the intersection of data, technology, and finance.
+I work in personalisation, product, and growth data science. I created this blog to build the foundations for a career in quantitative data science and quantitative development, and to share what I learn along the way.
 
 ## What you'll find here
 
