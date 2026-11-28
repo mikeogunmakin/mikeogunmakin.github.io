@@ -1,16 +1,34 @@
 {{- with site.Params.homeInfoParams }}
-<article class="first-entry home-info">
-    {{- with .Title }}
-    <header class="entry-header">
-        <h1>{{ . | markdownify }}</h1>
-    </header>
-    {{- end }}
-    <div class="entry-content md-content">
+<section class="hero" aria-labelledby="hero-title">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      {{- with .Title }}
+      <h1 class="display hero-title" id="hero-title">{{ . | markdownify }}</h1>
+      {{- end }}
+      <div class="lead">
         {{ $opts := dict "display" "block" }}
         {{ .Content | $.Page.RenderString $opts }}
+      </div>
+      <p class="hero-actions">
+        {{- range site.Params.socialIcons }}
+        <a class="btn btn-outline btn-sm" href="{{ trim .url " " | safeURL }}" target="_blank" rel="noopener noreferrer me">
+          {{- (.title | default .name) | title -}}
+        </a>
+        {{- end }}
+      </p>
     </div>
-    <footer class="entry-footer">
-        {{ partial "social_icons.html" (dict "align" site.Params.homeInfoParams.AlignSocialIconsTo) }}
-    </footer>
-</article>
+  </div>
+  <div class="wrap">
+    <ul class="strap">
+      {{- $glyphs := slice "g-sq" "g-dot" "g-empty" }}
+      {{- $i := 0 }}
+      {{- range site.Menus.main }}
+      {{- if in (slice "mresearch" "mindmaps" "projects") .Identifier }}
+      <li><a href="{{ .URL | absLangURL }}"><span class="g {{ index $glyphs (mod $i 3) }}" aria-hidden="true"></span>{{ .Name }}</a></li>
+      {{- $i = add $i 1 }}
+      {{- end }}
+      {{- end }}
+    </ul>
+  </div>
+</section>
 {{- end -}}
