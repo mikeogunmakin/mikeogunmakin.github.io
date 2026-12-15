@@ -7,4 +7,4 @@ tags:
 - introduction to probability
 ---
 
-![Mind map of the types of sample spaces: discrete (finite and countably infinite) and continuous](mindmap.jpg)
+![Mind map of the types of sample spaces: discrete (finite and countably infinite) and continuous (bounded and unbounded)](mindmap.png)
