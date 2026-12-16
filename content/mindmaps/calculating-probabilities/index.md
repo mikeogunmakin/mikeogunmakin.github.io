@@ -13,3 +13,5 @@ tags:
 ![Calculating probabilities for discrete sample spaces, with a worked example of two rolls of a tetrahedral die](discrete.png)
 
 ![Calculating probabilities for continuous sample spaces, with a worked example of a dart thrown into the unit square](continuous.png)
+
+![Calculating probabilities for discrete infinite sample spaces, with a worked example of tossing a fair coin until the first head](discrete-infinite.png)
