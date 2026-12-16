@@ -5,6 +5,7 @@ title: Properties derived from the axioms of probability
 tags:
 - mind maps
 - introduction to probability
+- mathematical foundations
 ---
 
 ![Mind map of the three axioms of probability and the ten properties derived from them](mindmap.png)

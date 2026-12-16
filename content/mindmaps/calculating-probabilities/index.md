@@ -5,6 +5,7 @@ title: Framework for calculating probabilities
 tags:
 - mind maps
 - introduction to probability
+- mathematical foundations
 ---
 
 ![Four-step framework for calculating probabilities: specify the sample space, specify the probability law, describe the event of interest, calculate the probability](mindmap.png)
