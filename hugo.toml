@@ -15,7 +15,7 @@ enableEmoji = true
 [params]
   env = 'production'
   title = 'Michael O.'
-  description = 'My personal website showcasing research, projects, and insights in Applied AI and quantitative finance.'
+  description = 'Interested in Experimentation and Applied AI/ML, with a particular focus on applications in FinTech and Trading.'
   keywords = ['blog', 'portfolio', 'articles']
   author = 'Michael O.'
   mainSections = ['mresearch', 'mindmaps']
@@ -34,7 +34,7 @@ enableEmoji = true
 
   [params.homeInfoParams]
     Title = "Thinking in Models"
-    Content = "Bridging my data science experience into Applied AI and Quantitative Finance, showcasing research, projects and insights in the field."
+    Content = "Interested in Experimentation and Applied AI/ML, with a particular focus on applications in FinTech and Trading."
 
   [[params.socialIcons]]
     name = 'github'
