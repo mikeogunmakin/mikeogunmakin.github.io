@@ -15,7 +15,7 @@ enableEmoji = true
 [params]
   env = 'production'
   title = 'Michael O.'
-  description = 'Interested in AI research engineering, computational mathematics and high-performance computing, with applications in quantitative finance, trading and FinTech.'
+  description = 'Interested in ML/AI research engineering, computational mathematics and high-performance computing, with applications in quantitative finance, trading and FinTech.'
   keywords = ['blog', 'portfolio', 'articles']
   author = 'Michael O.'
   mainSections = ['mresearch', 'mindmaps']
@@ -34,7 +34,7 @@ enableEmoji = true
 
   [params.homeInfoParams]
     Title = "Thinking in Models"
-    Content = "Interested in AI research engineering, computational mathematics and high-performance computing, with applications in quantitative finance, trading and FinTech."
+    Content = "Interested in ML/AI research engineering, computational mathematics and high-performance computing, with applications in quantitative finance, trading and FinTech."
 
   [[params.socialIcons]]
     name = 'github'
