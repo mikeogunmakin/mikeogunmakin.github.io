@@ -5,7 +5,7 @@ url: "/info/"
 summary: "info"
 ---
 
-Interested in applied ML/AI, computational mathematics and high-performance computing, with applications in quantitative finance, systematic trading and FinTech.
+Interested in data science and applied ML/AI, with applications in quantitative finance, systematic trading and FinTech.
 
 ## What you'll find here
 
