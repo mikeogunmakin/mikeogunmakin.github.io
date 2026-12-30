@@ -33,7 +33,7 @@ enableEmoji = true
   hideFooter = false
 
   [params.homeInfoParams]
-    Title = "Thinking in Models"
+    Title = "Thinking Systematically"
     Content = "Interested in data science and applied ML/AI, with applications in quantitative finance, systematic trading and FinTech."
 
   [[params.socialIcons]]
